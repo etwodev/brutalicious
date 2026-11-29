@@ -13,7 +13,11 @@
         { "type": "minecraft:item", "name": "minecraft:iron_nugget", "weight": 4, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 4 } } ] },
         { "type": "minecraft:item", "name": "minecraft:experience_bottle", "weight": 2, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } } ] },
         { "type": "minecraft:item", "name": "minecraft:name_tag", "weight": 1, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } } ] },
-        { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 1, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } } ] }
+        { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 1, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } } ] },
+        { "type": "minecraft:item", "name": "minecraft:enchanted_book", "weight": 1, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } }, { "function": "minecraft:enchant_randomly", "options": "#minecraft:on_random_loot" } ] },
+        { "type": "minecraft:tag", "name": "c:smithing_templates", "expand": true, "weight": 1, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } } ] },
+        { "type": "minecraft:tag", "name": "minecraft:trim_templates", "expand": true, "weight": 1, "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 1 } } ] }
+      ]
       ]
     }
   ]
